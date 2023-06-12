@@ -18,3 +18,7 @@ Furniture
 
 Banner ad![Neon Pink and Purple Shapes Modern Tech Corporate X-Frame Banner (1) (1) (1) (1) (1) (1) (1)](https://github.com/abhishek-1110/AceCart/assets/57557012/801146ea-6b5e-4f31-a0ef-828c61a5e1f4)
 
+GIF:
+
+![Orange Flash Sale Instagram Post (200 × 200px)](https://github.com/abhishek-1110/AceCart/assets/57557012/e079948e-36a2-47e3-a2d8-5cc91e67d9ed)
+
